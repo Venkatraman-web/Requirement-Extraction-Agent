@@ -1,0 +1,117 @@
+{
+  "functional_requirements": [
+    {
+      "description": "Students should be able to apply for leave from the app.",
+      "source_quote": "students should be able to apply for leave from the app",
+      "confidence": "high",
+      "id": "FR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Warden must approve or reject each request.",
+      "source_quote": "warden must approve or reject each request",
+      "confidence": "high",
+      "id": "FR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Students can raise maintenance complaints with a photo.",
+      "source_quote": "students can raise maintenance complaints with a photo",
+      "confidence": "high",
+      "id": "FR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Fees will be paid online using razorpay.",
+      "source_quote": "fees will be paid online using razorpay",
+      "confidence": "high",
+      "id": "FR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "Parents should get an SMS when leave is approved.",
+      "source_quote": "parents should get an SMS when leave is approved",
+      "confidence": "high",
+      "id": "FR-005",
+      "quote_verified": true
+    }
+  ],
+  "non_functional_requirements": [
+    {
+      "description": "App must load in under 3 seconds on mobile data.",
+      "source_quote": "app must load in under 3 seconds on mobile data",
+      "confidence": "high",
+      "id": "NFR-001",
+      "quote_verified": true
+    }
+  ],
+  "business_rules": [
+    {
+      "description": "A maximum of 2 weekend leaves are allowed per month.",
+      "source_quote": "max 2 weekend leaves per month",
+      "confidence": "high",
+      "id": "BR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Late fee is rs 100 per day after the 10th.",
+      "source_quote": "correction: finance says rs 100 per day, not 50",
+      "confidence": "high",
+      "id": "BR-002",
+      "quote_verified": true
+    }
+  ],
+  "integrations": [
+    {
+      "description": "Razorpay integration for online fee payment.",
+      "source_quote": "fees will be paid online using razorpay",
+      "confidence": "high",
+      "id": "INT-001",
+      "quote_verified": true
+    }
+  ],
+  "user_roles": [
+    {
+      "description": "Students who use the hostel management app.",
+      "source_quote": "students should be able to apply for leave from the app",
+      "confidence": "high",
+      "id": "ROLE-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Warden who approves or rejects leave requests.",
+      "source_quote": "warden must approve or reject each request",
+      "confidence": "high",
+      "id": "ROLE-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Parents who receive an SMS when leave is approved.",
+      "source_quote": "parents should get an SMS when leave is approved",
+      "confidence": "high",
+      "id": "ROLE-003",
+      "quote_verified": true
+    }
+  ],
+  "assumptions": [
+    {
+      "description": "We are assuming every student has a smartphone.",
+      "source_quote": "we are assuming every student has a smartphone",
+      "confidence": "high",
+      "id": "ASM-001",
+      "quote_verified": true
+    }
+  ],
+  "dependencies": [
+    {
+      "description": "Go live depends on the college sharing the student database.",
+      "source_quote": "go live depends on the college sharing the student database",
+      "confidence": "high",
+      "id": "DEP-001",
+      "quote_verified": true
+    }
+  ],
+  "schema_version": "1.0",
+  "source_name": "meeting-notes",
+  "source_type": "slack"
+}

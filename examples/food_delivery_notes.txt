@@ -1,0 +1,4 @@
+We want a food delivery app. Customers order food and pay through Razorpay.
+Restaurant owners manage menus. Orders below ₹100 are not accepted.
+The app should load within 2 seconds. We are assuming restaurants have internet.
+Launch depends on the payment gateway approval.

@@ -1,0 +1,35 @@
+College Library Management System - Requirements Summary
+
+1. Overview
+The college wants to replace its paper register with a web based library system.
+
+2. Users
+Students search for books and borrow them. Librarians issue and return books and
+maintain the catalogue. The chief librarian approves the purchase of new books.
+
+3. Features
+Students can search the catalogue by title, author or ISBN.
+Students can reserve a book that is currently issued to someone else.
+Librarians can add, edit and remove books.
+The system shall email a reminder two days before a book is due.
+
+4. Policies
+A student may hold at most 3 books at a time.
+The loan period is 14 days.
+A fine of Rs 5 per day is charged for late returns.
+Students with unpaid fines cannot borrow further books.
+
+5. Quality
+Search results must appear within 2 seconds.
+The system must support 500 concurrent users.
+All passwords must be stored encrypted.
+
+6. External systems
+Student details are imported from the college ERP.
+Reminder emails are sent through the college Gmail account.
+
+7. Assumptions and dependencies
+It is assumed that every student already has a college ID card with a barcode.
+Rollout depends on the IT department providing access to the ERP.
+
+Out of scope: an e-book reader and a mobile app.

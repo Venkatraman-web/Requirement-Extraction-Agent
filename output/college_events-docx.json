@@ -1,0 +1,236 @@
+{
+  "functional_requirements": [
+    {
+      "description": "A club coordinator can submit an event proposal with title, date, hall, capacity and fee.",
+      "source_quote": "A club coordinator can submit an event proposal with title, date, hall, capacity and fee.",
+      "confidence": "high",
+      "id": "FR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "A faculty advisor can approve or reject a proposal and must give a reason when rejecting.",
+      "source_quote": "A faculty advisor can approve or reject a proposal and must give a reason when rejecting.",
+      "confidence": "high",
+      "id": "FR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Only approved events are visible to students.",
+      "source_quote": "Only approved events are visible to students.",
+      "confidence": "high",
+      "id": "FR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Students can search events by name, club or date.",
+      "source_quote": "Students can search events by name, club or date.",
+      "confidence": "high",
+      "id": "FR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "Students can register for an event and cancel their registration.",
+      "source_quote": "Students can register for an event and cancel their registration.",
+      "confidence": "high",
+      "id": "FR-005",
+      "quote_verified": true
+    },
+    {
+      "description": "The system sends a confirmation email after registration.",
+      "source_quote": "The system sends a confirmation email after registration.",
+      "confidence": "high",
+      "id": "FR-006",
+      "quote_verified": true
+    },
+    {
+      "description": "Paid events collect the fee online and generate a receipt.",
+      "source_quote": "Paid events collect the fee online and generate a receipt.",
+      "confidence": "high",
+      "id": "FR-007",
+      "quote_verified": true
+    },
+    {
+      "description": "Coordinators mark attendance by scanning the QR code on the student's registration.",
+      "source_quote": "Coordinators mark attendance by scanning the QR code on the student's registration.",
+      "confidence": "high",
+      "id": "FR-008",
+      "quote_verified": true
+    },
+    {
+      "description": "Students who attended can download a participation certificate.",
+      "source_quote": "Students who attended can download a participation certificate.",
+      "confidence": "high",
+      "id": "FR-009",
+      "quote_verified": true
+    },
+    {
+      "description": "Administrators can export an attendance report as an Excel file.",
+      "source_quote": "Administrators can export an attendance report as an Excel file.",
+      "confidence": "high",
+      "id": "FR-010",
+      "quote_verified": true
+    }
+  ],
+  "non_functional_requirements": [
+    {
+      "description": "Event listing pages should load within 3 seconds.",
+      "source_quote": "Event listing pages should load within 3 seconds.",
+      "confidence": "high",
+      "id": "NFR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "The system should support 1,500 students registering within the same hour.",
+      "source_quote": "The system should support 1,500 students registering within the same hour.",
+      "confidence": "high",
+      "id": "NFR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "The application must work on mobile browsers.",
+      "source_quote": "The application must work on mobile browsers.",
+      "confidence": "high",
+      "id": "NFR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Only the administrator may view payment records of all students.",
+      "source_quote": "Only the administrator may view payment records of all students.",
+      "confidence": "high",
+      "id": "NFR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "Data must be backed up daily.",
+      "source_quote": "Data must be backed up daily.",
+      "confidence": "high",
+      "id": "NFR-005",
+      "quote_verified": true
+    }
+  ],
+  "business_rules": [
+    {
+      "description": "Registration closes 24 hours before the event starts.",
+      "source_quote": "Registration closes 24 hours before the event starts",
+      "confidence": "high",
+      "id": "BR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Registrations beyond the hall capacity go to a waiting list.",
+      "source_quote": "Registrations beyond the hall capacity go to a waiting list",
+      "confidence": "high",
+      "id": "BR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "The fee is refunded only if the student cancels at least 48 hours before the event.",
+      "source_quote": "The fee is refunded only if the student cancels at least 48 hours before the event",
+      "confidence": "high",
+      "id": "BR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Two events cannot be approved for the same hall at the same time.",
+      "source_quote": "Two events cannot be approved for the same hall at the same time",
+      "confidence": "high",
+      "id": "BR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "A certificate is issued only to students marked present.",
+      "source_quote": "A certificate is issued only to students marked present",
+      "confidence": "high",
+      "id": "BR-005",
+      "quote_verified": true
+    }
+  ],
+  "integrations": [
+    {
+      "description": "Students sign in with their college Google accounts.",
+      "source_quote": "Students sign in with their college Google accounts.",
+      "confidence": "high",
+      "id": "INT-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Online payments are processed through Razorpay.",
+      "source_quote": "Online payments are processed through Razorpay.",
+      "confidence": "high",
+      "id": "INT-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Confirmation emails are sent using the college SMTP server.",
+      "source_quote": "Confirmation emails are sent using the college SMTP server.",
+      "confidence": "high",
+      "id": "INT-003",
+      "quote_verified": true
+    }
+  ],
+  "user_roles": [
+    {
+      "description": "Student: Browses events, registers, pays the fee and downloads certificates",
+      "source_quote": "Student | Browses events, registers, pays the fee and downloads certificates",
+      "confidence": "high",
+      "id": "ROLE-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Club coordinator: Creates event proposals and marks attendance",
+      "source_quote": "Club coordinator | Creates event proposals and marks attendance",
+      "confidence": "high",
+      "id": "ROLE-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Faculty advisor: Approves or rejects event proposals",
+      "source_quote": "Faculty advisor | Approves or rejects event proposals",
+      "confidence": "high",
+      "id": "ROLE-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Administrator: Manages users, halls and reports",
+      "source_quote": "Administrator | Manages users, halls and reports",
+      "confidence": "high",
+      "id": "ROLE-004",
+      "quote_verified": true
+    }
+  ],
+  "assumptions": [
+    {
+      "description": "It is assumed that every student has a college email address.",
+      "source_quote": "It is assumed that every student has a college email address.",
+      "confidence": "high",
+      "id": "ASM-001",
+      "quote_verified": true
+    },
+    {
+      "description": "It is assumed that halls have a stable internet connection for QR scanning.",
+      "source_quote": "It is assumed that halls have a stable internet connection for QR scanning.",
+      "confidence": "high",
+      "id": "ASM-002",
+      "quote_verified": true
+    }
+  ],
+  "dependencies": [
+    {
+      "description": "The launch depends on the accounts office completing Razorpay merchant verification.",
+      "source_quote": "The launch depends on the accounts office completing Razorpay merchant verification.",
+      "confidence": "high",
+      "id": "DEP-001",
+      "quote_verified": true
+    },
+    {
+      "description": "The hall list and capacities must be provided by the estate office before development of booking begins.",
+      "source_quote": "The hall list and capacities must be provided by the estate office before development of booking begins.",
+      "confidence": "high",
+      "id": "DEP-002",
+      "quote_verified": true
+    }
+  ],
+  "schema_version": "1.0",
+  "source_name": "college_events.docx",
+  "source_type": "docx"
+}

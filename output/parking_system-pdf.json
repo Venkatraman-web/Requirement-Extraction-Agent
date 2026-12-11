@@ -1,0 +1,243 @@
+{
+  "functional_requirements": [
+    {
+      "description": "Drivers can see the number of free slots in each lot.",
+      "source_quote": "Drivers can see the number of free slots in each lot.",
+      "confidence": "high",
+      "id": "FR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Drivers can reserve a slot for a chosen date and time.",
+      "source_quote": "Drivers can reserve a slot for a chosen date and time.",
+      "confidence": "high",
+      "id": "FR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "The system reads the number plate at the entry gate and opens the barrier for a valid reservation.",
+      "source_quote": "The system reads the number plate at the entry gate and opens the barrier for\na valid reservation.",
+      "confidence": "high",
+      "id": "FR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Attendants can register a walk-in vehicle by entering its plate number.",
+      "source_quote": "Attendants can register a walk-in vehicle by entering its plate number.",
+      "confidence": "high",
+      "id": "FR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "Drivers receive a digital receipt after payment.",
+      "source_quote": "Drivers receive a digital receipt after payment.",
+      "confidence": "high",
+      "id": "FR-005",
+      "quote_verified": true
+    },
+    {
+      "description": "Lot managers can change hourly tariffs.",
+      "source_quote": "Lot managers can change hourly tariffs.",
+      "confidence": "high",
+      "id": "FR-006",
+      "quote_verified": true
+    },
+    {
+      "description": "Lot managers can view a daily revenue report for each lot.",
+      "source_quote": "Lot managers can view a daily revenue report for each lot.",
+      "confidence": "high",
+      "id": "FR-007",
+      "quote_verified": true
+    },
+    {
+      "description": "Drivers reserve slots and pay.",
+      "source_quote": "Drivers reserve slots and pay.",
+      "confidence": "high",
+      "id": "FR-008",
+      "quote_verified": true
+    },
+    {
+      "description": "Attendants check vehicles in and out and handle walk-ins.",
+      "source_quote": "Attendants check vehicles in and out and handle walk-ins.",
+      "confidence": "high",
+      "id": "FR-009",
+      "quote_verified": true
+    },
+    {
+      "description": "Lot managers set tariffs and view revenue.",
+      "source_quote": "Lot managers set tariffs and view revenue.",
+      "confidence": "high",
+      "id": "FR-010",
+      "quote_verified": true
+    },
+    {
+      "description": "A system administrator manages accounts.",
+      "source_quote": "A system administrator\nmanages accounts.",
+      "confidence": "high",
+      "id": "FR-011",
+      "quote_verified": true
+    }
+  ],
+  "non_functional_requirements": [
+    {
+      "description": "The barrier must open within 2 seconds of reading a valid plate.",
+      "source_quote": "The barrier must open within 2 seconds of reading a valid plate.",
+      "confidence": "high",
+      "id": "NFR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "The system must be available 99.5 percent of the time.",
+      "source_quote": "The system must be available 99.5 percent of the time.",
+      "confidence": "high",
+      "id": "NFR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Gates must keep working for up to 4 hours if the internet connection fails.",
+      "source_quote": "Gates must keep working for up to 4 hours if the internet connection fails.",
+      "confidence": "high",
+      "id": "NFR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Number plate images must be deleted after 30 days.",
+      "source_quote": "Number plate images must be deleted after 30 days.",
+      "confidence": "high",
+      "id": "NFR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "All payment traffic must be encrypted.",
+      "source_quote": "All payment traffic must be encrypted.",
+      "confidence": "high",
+      "id": "NFR-005",
+      "quote_verified": true
+    }
+  ],
+  "business_rules": [
+    {
+      "description": "The first 15 minutes are free.",
+      "source_quote": "In the review meeting the grace period was changed from 10 minutes to 15\nminutes.",
+      "confidence": "high",
+      "id": "BR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "A reservation is released if the driver does not arrive within 30 minutes.",
+      "source_quote": "A reservation is released if the driver\ndoes not arrive within 30 minutes",
+      "confidence": "high",
+      "id": "BR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Overstay is charged at 1.5 times the hourly tariff.",
+      "source_quote": "Overstay is charged at 1.5 times the\nhourly tariff",
+      "confidence": "high",
+      "id": "BR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "A driver can hold at most 2 active reservations.",
+      "source_quote": "A driver can hold at most 2 active\nreservations",
+      "confidence": "high",
+      "id": "BR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "A lost ticket is charged the full day rate.",
+      "source_quote": "A lost ticket is charged the full day rate",
+      "confidence": "high",
+      "id": "BR-005",
+      "quote_verified": true
+    }
+  ],
+  "integrations": [
+    {
+      "description": "Payments use the Paytm payment gateway.",
+      "source_quote": "Payments use the Paytm payment gateway.",
+      "confidence": "high",
+      "id": "INT-001",
+      "quote_verified": true
+    },
+    {
+      "description": "SMS alerts are sent through Twilio.",
+      "source_quote": "SMS alerts are sent through Twilio.",
+      "confidence": "high",
+      "id": "INT-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Entry and exit cameras from the existing vendor provide plate images.",
+      "source_quote": "Entry and exit cameras from the existing vendor provide plate images.",
+      "confidence": "high",
+      "id": "INT-003",
+      "quote_verified": true
+    }
+  ],
+  "user_roles": [
+    {
+      "description": "Drivers reserve slots and pay.",
+      "source_quote": "Drivers reserve slots and pay.",
+      "confidence": "high",
+      "id": "ROLE-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Attendants check vehicles in and out and handle walk-ins.",
+      "source_quote": "Attendants check vehicles in and out and handle walk-ins.",
+      "confidence": "high",
+      "id": "ROLE-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Lot managers set tariffs and view revenue.",
+      "source_quote": "Lot managers set tariffs and view revenue.",
+      "confidence": "high",
+      "id": "ROLE-003",
+      "quote_verified": true
+    },
+    {
+      "description": "A system administrator manages accounts.",
+      "source_quote": "A system administrator\nmanages accounts.",
+      "confidence": "high",
+      "id": "ROLE-004",
+      "quote_verified": true
+    }
+  ],
+  "assumptions": [
+    {
+      "description": "Number plates follow the standard Indian format.",
+      "source_quote": "We assume that number plates follow the standard Indian format.",
+      "confidence": "high",
+      "id": "ASM-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Each lot has mains power at both gates.",
+      "source_quote": "We assume each lot has mains power at both gates.",
+      "confidence": "high",
+      "id": "ASM-002",
+      "quote_verified": true
+    }
+  ],
+  "dependencies": [
+    {
+      "description": "Development of gate control depends on the camera vendor sharing its interface documentation.",
+      "source_quote": "Development of gate control depends on the camera vendor sharing its interface\ndocumentation.",
+      "confidence": "high",
+      "id": "DEP-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Go-live depends on approval of the revised tariffs by the city authority.",
+      "source_quote": "Go-live depends on approval of the revised tariffs by the city authority.",
+      "confidence": "high",
+      "id": "DEP-002",
+      "quote_verified": true
+    }
+  ],
+  "schema_version": "1.0",
+  "source_name": "parking_system.pdf",
+  "source_type": "pdf"
+}

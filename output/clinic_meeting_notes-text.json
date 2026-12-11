@@ -1,0 +1,285 @@
+{
+  "functional_requirements": [
+    {
+      "description": "Patients should be able to book, cancel and reschedule appointments from mobile.",
+      "source_quote": "patients shud be able to book, cancel and reschedule appts from mobile",
+      "confidence": "high",
+      "id": "FR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Front desk must be able to add a walk in patient quickly.",
+      "source_quote": "also walk-ins!! front desk must be able to add a walk in patient quickly",
+      "confidence": "high",
+      "id": "FR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Front desk can book for patients who do not have smartphones.",
+      "source_quote": "for those who dont, front desk books for them",
+      "confidence": "high",
+      "id": "FR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "The front desk must be able to see today's list on one screen.",
+      "source_quote": "Arjun: \"I need to see todays list on one screen\"",
+      "confidence": "high",
+      "id": "FR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "Doctors can see their own schedule only, while Dr Meera sees everything as admin.",
+      "source_quote": "doctors to see their own schedule only. Dr Meera sees everything (she's admin also)",
+      "confidence": "high",
+      "id": "FR-005",
+      "quote_verified": true
+    },
+    {
+      "description": "Patient registration requires name, phone, and DOB, with email being optional.",
+      "source_quote": "patient registration - name, phone, DOB. email optional",
+      "confidence": "high",
+      "id": "FR-006",
+      "quote_verified": true
+    },
+    {
+      "description": "The system must send a reminder to the patient before the appointment via SMS.",
+      "source_quote": "reminder to patient before appt. SMS definitely",
+      "confidence": "high",
+      "id": "FR-007",
+      "quote_verified": true
+    },
+    {
+      "description": "Patients can cancel up to 4 hours before the appointment, and after that, only the front desk can cancel.",
+      "source_quote": "cancel window - changed: Dr Meera now says 4 hours not 2",
+      "confidence": "high",
+      "id": "FR-008",
+      "quote_verified": true
+    },
+    {
+      "description": "Consultation fee can be paid online at booking or at the desk.",
+      "source_quote": "consultation fee to be paid online at booking OR at the desk",
+      "confidence": "high",
+      "id": "FR-009",
+      "quote_verified": true
+    },
+    {
+      "description": "Receipts must be generated automatically.",
+      "source_quote": "receipts must be generated automatically",
+      "confidence": "high",
+      "id": "FR-010",
+      "quote_verified": true
+    },
+    {
+      "description": "Sunita wants a daily collection report with export to excel.",
+      "source_quote": "Sunita wants daily collection report, export to excel",
+      "confidence": "high",
+      "id": "FR-011",
+      "quote_verified": true
+    },
+    {
+      "description": "Doctors can block leave days, and the system should not allow booking on those days.",
+      "source_quote": "doctors can block leave days, system shud not allow booking on those days",
+      "confidence": "high",
+      "id": "FR-012",
+      "quote_verified": false
+    },
+    {
+      "description": "Patients log in using OTP only.",
+      "source_quote": "OTP finalised. no passwords for patients",
+      "confidence": "high",
+      "id": "FR-013",
+      "quote_verified": true
+    },
+    {
+      "description": "Staff log in using email and password.",
+      "source_quote": "staff use email + password",
+      "confidence": "high",
+      "id": "FR-014",
+      "quote_verified": true
+    },
+    {
+      "description": "Only staff who need patient data should see medical notes, and the front desk must not see medical notes.",
+      "source_quote": "patient data is sensitive. only staff who need it should see medical notes. front desk must NOT see medical notes",
+      "confidence": "high",
+      "id": "FR-015",
+      "quote_verified": true
+    },
+    {
+      "description": "The system must maintain an audit log of who changed an appointment and when.",
+      "source_quote": "audit - who changed an appointment and when",
+      "confidence": "high",
+      "id": "FR-016",
+      "quote_verified": true
+    }
+  ],
+  "non_functional_requirements": [
+    {
+      "description": "App must be very fast.",
+      "source_quote": "Dr Meera says app must be \"very fast\"",
+      "confidence": "high",
+      "id": "NFR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Page load must be under 3 seconds on normal 4G.",
+      "source_quote": "page load under 3 sec on normal 4G",
+      "confidence": "high",
+      "id": "NFR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "The system must not be down during clinic hours from 8am to 9pm.",
+      "source_quote": "uptime: clinic open 8am-9pm, system must not be down in those hours",
+      "confidence": "high",
+      "id": "NFR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "A backup must run every night.",
+      "source_quote": "backup every night",
+      "confidence": "high",
+      "id": "NFR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "Font should be big enough and screens simple so senior citizens do not struggle with small text.",
+      "source_quote": "senior citizens struggle with small text. font should be big enough / simple screens",
+      "confidence": "high",
+      "id": "NFR-005",
+      "quote_verified": true
+    }
+  ],
+  "business_rules": [
+    {
+      "description": "No show fees are not refunded, but fees for appointments cancelled in time are fully refunded.",
+      "source_quote": "no show - fee not refunded.  cancelled in time - full refund",
+      "confidence": "high",
+      "id": "BR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Each slot is 15 minutes, except Dr Rao who wants 20 minute slots for his patients.",
+      "source_quote": "each slot 15 min.  Dr Rao wants 20 min slots for his patients",
+      "confidence": "high",
+      "id": "BR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "There is a maximum of 30 patients per doctor per day.",
+      "source_quote": "max 30 patients per doctor per day",
+      "confidence": "high",
+      "id": "BR-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Double booking is not allowed.",
+      "source_quote": "no double booking!! happened twice last month, very bad",
+      "confidence": "high",
+      "id": "BR-004",
+      "quote_verified": true
+    },
+    {
+      "description": "Records must be kept for a minimum of 3 years, pending legal confirmation.",
+      "source_quote": "keep records minimum 3 years (Sunita: legal said something about this, need to confirm)",
+      "confidence": "low",
+      "id": "BR-005",
+      "quote_verified": true
+    },
+    {
+      "description": "The system should handle around 200 patients a day, maybe more during flu season.",
+      "source_quote": "should handle around 200 patients a day, maybe more during flu season",
+      "confidence": "high",
+      "id": "BR-006",
+      "quote_verified": true
+    }
+  ],
+  "integrations": [
+    {
+      "description": "Use Razorpay for online payments.",
+      "source_quote": "use Razorpay for online",
+      "confidence": "high",
+      "id": "INT-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Payments should go into Tally, pending confirmation if the Tally version supports it.",
+      "source_quote": "accounts uses Tally. would be good if payments go into Tally. Sunita to confirm if Tally version supports it",
+      "confidence": "medium",
+      "id": "INT-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Use MSG91 as the SMS vendor.",
+      "source_quote": "SMS vendor: going with MSG91 (Imran sent options on mail)",
+      "confidence": "high",
+      "id": "INT-003",
+      "quote_verified": true
+    }
+  ],
+  "user_roles": [
+    {
+      "description": "Front desk staff who add walk-ins, view today's list, handle cancellations after the time window, and book for patients without smartphones.",
+      "source_quote": "front desk must be able to add a walk in patient quickly",
+      "confidence": "high",
+      "id": "ROLE-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Doctors who see their own schedule only, block leave days, and have specified slot durations and daily patient limits.",
+      "source_quote": "doctors to see their own schedule only. Dr Meera sees everything (she's admin also)",
+      "confidence": "high",
+      "id": "ROLE-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Clinic head and admin Dr Meera who sees everything, acts as admin, and provides doctor timings.",
+      "source_quote": "Dr Meera sees everything (she's admin also)",
+      "confidence": "high",
+      "id": "ROLE-003",
+      "quote_verified": true
+    },
+    {
+      "description": "Accounts staff Sunita who handles payments, daily collection reports, and Tally/Razorpay integration checks.",
+      "source_quote": "Sunita: consultation fee to be paid online at booking OR at the desk",
+      "confidence": "high",
+      "id": "ROLE-004",
+      "quote_verified": true
+    }
+  ],
+  "assumptions": [
+    {
+      "description": "Patients have smartphones.",
+      "source_quote": "we are assuming patients have smartphones. for those who dont, front desk books for them",
+      "confidence": "high",
+      "id": "ASM-001",
+      "quote_verified": true
+    },
+    {
+      "description": "The clinic will provide one tablet at the desk.",
+      "source_quote": "assuming clinic will provide one tablet at the desk",
+      "confidence": "high",
+      "id": "ASM-002",
+      "quote_verified": true
+    }
+  ],
+  "dependencies": [
+    {
+      "description": "The project waits for the doctor timings list by Friday.",
+      "source_quote": "Dr Meera: \"we will give the doctor timings list by Friday, nothing can start without it\"",
+      "confidence": "high",
+      "id": "DEP-001",
+      "quote_verified": true
+    },
+    {
+      "description": "The target go live depends on Razorpay account KYC approval.",
+      "source_quote": "Sunita: Razorpay account needs KYC approval, applied last week, waiting",
+      "confidence": "high",
+      "id": "DEP-002",
+      "quote_verified": true
+    }
+  ],
+  "schema_version": "1.0",
+  "source_name": "clinic_meeting_notes.txt",
+  "source_type": "text"
+}

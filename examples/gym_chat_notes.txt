@@ -1,0 +1,18 @@
+gym app - notes from chat w/ owner Vikram (fictional)
+
+ok so members shud see class timings n book a spot
+trainers mark attendance
+also receptionist adds new members, takes cash
+class max 20 ppl.. actually make it 25
+membership expired = cant book. important!!
+payments online thru stripe
+vikram wants "something like netflix" lol
+should we do diet plans? not sure, ask later
+notification when class cancelled - push notif, use firebase
+must work on android and iphone both
+dont store card details on our side
+cancel booking atleast 1 hr before else marked no show
+3 no shows in a month -> booking blocked for a week
+assuming all members have smartphones
+cant launch till stripe account is verified
+chat support - NOT in v1

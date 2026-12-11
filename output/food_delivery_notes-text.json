@@ -1,0 +1,89 @@
+{
+  "functional_requirements": [
+    {
+      "description": "Customers can order food.",
+      "source_quote": "Customers order food and pay through Razorpay.",
+      "confidence": "high",
+      "id": "FR-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Customers can pay through Razorpay.",
+      "source_quote": "Customers order food and pay through Razorpay.",
+      "confidence": "high",
+      "id": "FR-002",
+      "quote_verified": true
+    },
+    {
+      "description": "Restaurant owners can manage menus.",
+      "source_quote": "Restaurant owners manage menus.",
+      "confidence": "high",
+      "id": "FR-003",
+      "quote_verified": true
+    }
+  ],
+  "non_functional_requirements": [
+    {
+      "description": "The app should load within 2 seconds.",
+      "source_quote": "The app should load within 2 seconds.",
+      "confidence": "high",
+      "id": "NFR-001",
+      "quote_verified": true
+    }
+  ],
+  "business_rules": [
+    {
+      "description": "Orders below ₹100 are not accepted.",
+      "source_quote": "Orders below ₹100 are not accepted.",
+      "confidence": "high",
+      "id": "BR-001",
+      "quote_verified": true
+    }
+  ],
+  "integrations": [
+    {
+      "description": "Razorpay payment gateway",
+      "source_quote": "Customers order food and pay through Razorpay.",
+      "confidence": "high",
+      "id": "INT-001",
+      "quote_verified": true
+    }
+  ],
+  "user_roles": [
+    {
+      "description": "Customers",
+      "source_quote": "Customers order food and pay through Razorpay.",
+      "confidence": "high",
+      "id": "ROLE-001",
+      "quote_verified": true
+    },
+    {
+      "description": "Restaurant owners",
+      "source_quote": "Restaurant owners manage menus.",
+      "confidence": "high",
+      "id": "ROLE-002",
+      "quote_verified": true
+    }
+  ],
+  "assumptions": [
+    {
+      "description": "Restaurants have internet.",
+      "source_quote": "We are assuming restaurants have internet.",
+      "confidence": "high",
+      "id": "ASM-001",
+      "quote_verified": true
+    }
+  ],
+  "dependencies": [
+    {
+      "description": "Payment gateway approval",
+      "source_quote": "Launch depends on the payment gateway approval.",
+      "confidence": "high",
+      "id": "DEP-001",
+      "quote_verified": true
+    }
+  ],
+  "schema_version": "1.0",
+  "source_name": "food_delivery_notes.txt",
+  "source_type": "text"
+}

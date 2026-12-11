@@ -1,0 +1,15 @@
+# Secrets
+.env
+
+# Node
+node_modules/
+dist/
+
+# Local development only, not published
+tests/
+evaluation/
+CLAUDE.md
+TASK.md
+
+# Office lock files
+.~lock.*#
